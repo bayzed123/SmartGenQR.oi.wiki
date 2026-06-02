@@ -22,9 +22,9 @@ To ensure a welcoming and inclusive environment for all contributors, SmartGen a
 
 ### How to Contribute
 
-If you're interested in contributing code, please follow the detailed setup guide and development workflow outlined in the [Setup Guide](#setup-guide) section of this Wiki. Key steps include:
+If you're interested in contributing code, please follow the detailed setup guide and development workflow outlined in the [Setup Guide](WIKI_Setup_Guide.md) section of this Wiki. Key steps include:
 
-1.  **Fork the Repository:** Create a copy of the [SmartGenQR.oi GitHub repository](https://github.com/bayzed123/SmartGenQR.oi) under your own GitHub account.
+1.  **Fork the Repository:** Create a copy of the [SmartGen](https://github.com/bayzed123/SmartGenQR.oi) under your own GitHub account.
 2.  **Clone Your Fork:** Download your forked repository to your local machine.
 3.  **Install Dependencies:** Use `pnpm install` to set up the project dependencies.
 4.  **Create a Feature Branch:** Work on your changes in a dedicated branch (e.g., `feature/your-feature-name`).
@@ -55,7 +55,7 @@ If you find SmartGen helpful, consider supporting its development. Your apprecia
 *   **PayPal:** [@connectwithbayezid](https://www.paypal.me/connectwithbayezid)
 *   **Payoneer:** `cwb.agency@outlook.com`
 
-## License
+## [License] (LICENSE)
 
 This project is licensed under the MIT License with additional terms. Refer to the `LICENSE` file in the repository for full details.
 
